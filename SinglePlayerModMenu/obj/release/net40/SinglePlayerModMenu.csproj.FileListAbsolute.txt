@@ -1,0 +1,6 @@
+C:\Users\etgam\Desktop\AI\Projects\AQ3D-RnD\SinglePlayerModMenu\obj\release\net40\SinglePlayerModMenu.csproj.AssemblyReference.cache
+C:\Users\etgam\Desktop\AI\Projects\AQ3D-RnD\SinglePlayerModMenu\obj\release\net40\SinglePlayerModMenu.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\etgam\Desktop\AI\Projects\AQ3D-RnD\SinglePlayerModMenu\obj\release\net40\SinglePlayerModMenu.AssemblyInfoInputs.cache
+C:\Users\etgam\Desktop\AI\Projects\AQ3D-RnD\SinglePlayerModMenu\obj\release\net40\SinglePlayerModMenu.AssemblyInfo.cs
+C:\Users\etgam\Desktop\AI\Projects\AQ3D-RnD\SinglePlayerModMenu\obj\release\net40\SinglePlayerModMenu.csproj.CoreCompileInputs.cache
+C:\Users\etgam\Desktop\AI\Projects\AQ3D-RnD\SinglePlayerModMenu\obj\release\net40\SinglePlayerModMenu.sourcelink.json

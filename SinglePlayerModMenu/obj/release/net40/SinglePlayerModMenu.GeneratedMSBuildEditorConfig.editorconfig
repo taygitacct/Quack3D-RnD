@@ -1,0 +1,8 @@
+is_global = true
+build_property.RootNamespace = SinglePlayerModMenu
+build_property.ProjectDir = C:\Users\etgam\Desktop\AI\Projects\AQ3D-RnD\SinglePlayerModMenu\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.CsWinRTUseWindowsUIXamlProjections = false
+build_property.EffectiveAnalysisLevelStyle = 
+build_property.EnableCodeStyleSeverity = 
